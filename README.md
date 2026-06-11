@@ -11,7 +11,7 @@ No es un prompt suelto: es un sistema de 3 prompts interconectados, donde la sal
 La idea central del enfoque: buscar empresas sólidas que el mercado castiga temporalmente y apostar a su recuperación, evitando las que están baratas porque su negocio se está deteriorando de verdad.
 
 ## Qué necesitas antes de empezar
-- Acceso a una IA con búsqueda web activada (ChatGPT, Claude, Gemini), para que las cifras sean reales y actuales.
+- Acceso a una IA con búsqueda web activada (ChatGPT, Claude, Gemini), para que las cifras sean reales y actuales. Igualmente debes contar con la opción de habilitar el modo investigación
 
 ## Cómo usarlo
 Ejecuta los 3 prompts en orden. Donde veas "PEGAR", copia el resultado del paso anterior en el siguiente.

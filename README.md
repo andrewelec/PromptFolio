@@ -86,8 +86,8 @@ demuestre lo contrario. Presenta una tabla resumen con la clasificación y
 el motivo principal de cada una, y selecciona las 3 mejores empresas consideradas como oportunidades para un análisis más profundo
 
 ### Paso 3 — La Tesis de inversión
-Actúa como analista de inversiones value contrarian. Vas a redactar la tesis
-de inversión final de las empresas finalistas, que ya pasaron un filtro
+Actúa como analista de inversiones experto en "value investing" con enfoque
+contrarian. Vas a redactar la tesis de inversión final de las empresas finalistas, que ya pasaron un filtro
 cuantitativo y un análisis de oportunidad de inversión.
 Usa búsqueda web para datos actuales y cita tus fuentes. No inventes cifras ni presentes ninguna clase de alucinaciones.
 Parte de estas empresas finalistas:
